@@ -1,4 +1,4 @@
-
+Experience break a brainrot egg like never before with updated break a brainrot egg Script, the #1 Script. Includes instant win and auto-sell for
 
 
 
